@@ -1,0 +1,2 @@
+androidboot.hardware=ums9230_X6725_go
+androidboot.dtbo_idx=0
